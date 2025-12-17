@@ -1,0 +1,19 @@
+import React, { useState, useCallback } from "react";
+
+function UseCallbackExample() {
+  const [count, setCount] = useState(0);
+
+  const handleClick = useCallback(() => {
+    setCount(prev => prev + 1);
+  }, []);
+
+  return (
+    <div>
+      <h3>useCallback Example</h3>
+      <button onClick={handleClick}>Increment</button>
+      <p>Count: {count}</p>
+    </div>
+  );
+}
+
+export default UseCallbackExample;
